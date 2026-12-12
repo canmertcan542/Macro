@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "macro_lunge",
+  "version": "${version}",
+  "name": "Macro Lunge",
+  "description": "Press a key to swap to hotbar slot 2 and back.",
+  "authors": [],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.macrolunge.MacroLungeMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
